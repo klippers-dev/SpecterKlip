@@ -1,13 +1,13 @@
 <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="specter-favicon-gradient" x1="15" y1="15" x2="85" y2="90" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stopColor="#cba6f7" stopOpacity="0.9" />
-      <stop offset="50%" stopColor="#89b4fa" stopOpacity="0.8" />
-      <stop offset="100%" stopColor="#f38ba8" stopOpacity="0.9" />
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#89b4fa" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#f38ba8" stop-opacity="0.9" />
     </linearGradient>
     <linearGradient id="specter-favicon-border" x1="50" y1="0" x2="50" y2="100" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stopColor="#ffffff" stopOpacity="0.8" />
-      <stop offset="100%" stopColor="#ffffff" stopOpacity="0.2" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2" />
     </linearGradient>
   </defs>
   
