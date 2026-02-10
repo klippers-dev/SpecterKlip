@@ -1,0 +1,41 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="specter-favicon-gradient" x1="15" y1="15" x2="85" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#cba6f7" stopOpacity="0.9" />
+      <stop offset="50%" stopColor="#89b4fa" stopOpacity="0.8" />
+      <stop offset="100%" stopColor="#f38ba8" stopOpacity="0.9" />
+    </linearGradient>
+    <linearGradient id="specter-favicon-border" x1="50" y1="0" x2="50" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#ffffff" stopOpacity="0.8" />
+      <stop offset="100%" stopColor="#ffffff" stopOpacity="0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main Ghost Body -->
+  <path 
+    d="M50 15 C30 15 15 30 15 55 L15 85 C15 90 20 90 25 85 L35 75 L50 85 L65 75 L75 85 C80 90 85 90 85 85 L85 55 C85 30 70 15 50 15 Z" 
+    fill="url(#specter-favicon-gradient)" 
+    stroke="url(#specter-favicon-border)" 
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Eyes - White/Glassy -->
+  <circle cx="35" cy="45" r="5" fill="white" fill-opacity="0.9" />
+  <circle cx="65" cy="45" r="5" fill="white" fill-opacity="0.9" />
+  
+  <!-- Internal Lines -->
+  <path d="M50 25 V 35" stroke="white" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round" />
+  <path d="M35 75 V 65" stroke="white" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round" />
+  <path d="M65 75 V 65" stroke="white" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round" />
+  
+  <!-- Keyhole -->
+  <path 
+    d="M50 55 L50 65 M45 60 H55" 
+    stroke="white" 
+    stroke-width="3" 
+    stroke-linecap="round" 
+    opacity="0.9"
+  />
+</svg>
