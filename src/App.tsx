@@ -533,10 +533,7 @@ function App() {
               <>
                 <ClipboardHistory
                   history={clipboardHistory}
-                  onCopy={(val) => {
-                    navigator.clipboard.writeText(val);
-                    toast(<ClipboardToast message="Copied from history!" />);
-                  }}
+                  onCopy={(val) => handleCopy(val)}
                   onClear={() => {
                     setClipboardHistory([]);
                     navigator.clipboard.writeText(' ');
@@ -770,9 +767,6 @@ function App() {
 
               {/* Header & Search */}
               <DashboardHeader
-                clipboardHistory={clipboardHistory}
-                onCopy={handleCopy}
-                onClearHistory={() => setClipboardHistory([])}
                 searchQuery={searchQuery}
                 setSearchQuery={setSearchQuery}
                 searchInValues={searchInValues}

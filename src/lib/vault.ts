@@ -482,7 +482,7 @@ export async function mergeSecrets(backupContent: string, password: string): Pro
 
         // Merge logic: update existing by name, add new ones
         const now = Date.now();
-        const existingNames = new Set(secretsCache.map(s => s.name.toLowerCase()));
+
 
         for (const imported of importedSecrets) {
             const existingIndex = secretsCache.findIndex(

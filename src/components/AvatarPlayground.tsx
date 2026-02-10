@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Facehash } from 'facehash';
 import { X, RefreshCw, Check } from 'lucide-react';
-import Logo from './Logo';
 import './AvatarPlayground.css';
 
 export interface AvatarConfig {
